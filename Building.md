@@ -1,3 +1,5 @@
+### Building
+
 You can build this just like a regular Godot build, as stated in the README.
 
 For future builds, I'm going to compile in a Ubuntu 20 container. 
@@ -26,7 +28,7 @@ sudo apt install -y pkg-config mono-devel dotnet-sdk-8.0 libmonosgen*
 ```
 4. You can now build it. Here's an example for the Linux editor: `scons -j4 platform=x11 target=release_debug use_llvm=yes linker=lld use_ccache=yes module_mono_enabled=yes mono_glue=yes mono_static=yes copy_mono_root=yes`
 
-
+---
 ### Mono
 
 If you compile Mono, you'll likely face a problem involving the 16-bit shadows thing on Viewports (this is a one-time issue, however).
