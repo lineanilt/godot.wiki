@@ -16,7 +16,7 @@ Here's an easy way to build it in a container (Distrobox):
 sudo apt update
 sudo apt install -y scons build-essential pkg-config libx11-dev libxcursor-dev \
     libxinerama-dev libgl1-mesa-dev libglu-dev libasound2-dev libpulse-dev \
-    libudev-dev libxi-dev libxrandr-dev clang lld ccache
+    libudev-dev libxi-dev libxrandr-dev clang lld ccache git 
 
 # For Mono
 wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
