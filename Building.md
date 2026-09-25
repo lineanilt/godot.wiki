@@ -52,3 +52,4 @@ You can fix it by doing the following.
 5. Save it and rebuild.
 
 
+You have to do this again when you rebuild Glue.
